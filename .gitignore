@@ -23,9 +23,6 @@
 # Compiled python
 *.pyc
 
-# Compiled MATLAB
-*.mex*
-
 # IPython notebook checkpoints
 .ipynb_checkpoints
 
@@ -51,9 +48,6 @@
 .DS_Store
 
 ## Caffe
-
-# User's build configuration
-Makefile.config
 
 # Data and models are either
 # 1. reference, and not casually committed
