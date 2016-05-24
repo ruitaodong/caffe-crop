@@ -67,7 +67,6 @@ build
 .build_debug/*
 .build_release/*
 *.testbin
-*.bin
 python/caffe/proto/
 cmake_build
 .cmake_build
