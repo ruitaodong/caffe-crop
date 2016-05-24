@@ -66,7 +66,6 @@ models/*
 build
 .build_debug/*
 .build_release/*
-distribute/*
 *.testbin
 *.bin
 python/caffe/proto/
